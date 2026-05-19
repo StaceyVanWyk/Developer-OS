@@ -1,0 +1,20 @@
+[
+    {
+        "title": "3",
+        "category": "3",
+        "content": "sdjfhuds",
+        "timestamp": "2026-05-19 12:46:57"
+    },
+    {
+        "title": "Design Think ",
+        "category": "Bussinnes ",
+        "content": "There a five main princlples to desing thinking",
+        "timestamp": "2026-05-19 12:48:09"
+    },
+    {
+        "title": "Python",
+        "category": "Programming",
+        "content": "Today i Learned about store data in a text format usong json",
+        "timestamp": "2026-05-19 12:49:37"
+    }
+]

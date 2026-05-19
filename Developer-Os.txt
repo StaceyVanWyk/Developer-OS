@@ -1,0 +1,21 @@
+Learn Engineering Thinking
+ 
+Proffesional Workflow
+
+1. Plan 
+- What problem are we solving.
+
+2. Design
+- Folder structure  and architecture. 
+
+3. Build 
+- Write clean code .
+
+4. Test 
+- Break things intentionally 
+
+5. Automate
+- Git + CI/CD later.
+
+6. Improve
+- Add features over time. 
